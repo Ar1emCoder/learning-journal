@@ -2,5 +2,14 @@
 <project version="4">
   <component name="VcsDirectoryMappings">
     <mapping directory="$PROJECT_DIR$" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Real-time-Notification-Hub" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/algorithms-journal" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/finance-tracker" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/git-practice" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/habit-tracker" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/habit-tracker-api" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/movie-catalog-api" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/notes-app" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/python-basics" vcs="Git" />
   </component>
 </project>
